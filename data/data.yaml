@@ -1,0 +1,18 @@
+# Path to the dataset
+path: C:\Users\oknev\Documents\Projects\Computer-Vision\data
+
+# Paths to the training, validation, and test images
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+# Number of classes
+nc: 3
+names: ['Helmet', 'No-Helmet', 'person']
+
+roboflow:
+  workspace: naratipws
+  project: motorcycle-helmet-w75eo
+  version: 1
+  license: MIT
+  url: https://universe.roboflow.com/naratipws/motorcycle-helmet-w75eo/dataset/1
